@@ -1,0 +1,17 @@
+{
+  "name": "ctr-debt-reconciliation-offset",
+  "displayName": "Lập Biên bản đối chiếu công nợ và thỏa thuận bù trừ công nợ 3 bên",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ctr-debt-reconciliation-offset",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Lập Biên bản đối chiếu công nợ và thỏa thuận bù trừ công nợ 3 bên - Biên bản đối chiếu xác nhận công nợ định kỳ | AI Skill Hợp đồng & NĐ 30",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ctr-debt-reconciliation-offset cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ctr-debt-reconciliation-offset"
+  ]
+}
